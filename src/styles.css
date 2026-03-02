@@ -1,0 +1,80 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.login-container {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 150px;
+
+}
+
+input {
+
+  padding: 10px;
+  margin: 10px;
+  width: 250px;
+
+}
+
+button {
+
+  padding: 10px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  border: none;
+
+}
+
+.dashboard {
+
+  display: flex;
+  height: 100vh;
+
+}
+
+.sidebar {
+
+  width: 200px;
+  background: #222;
+  color: white;
+  padding: 20px;
+
+}
+
+.sidebar button {
+
+  width: 100%;
+  margin-top: 10px;
+  background: #444;
+
+}
+
+.main {
+
+  flex: 1;
+  padding: 20px;
+
+}
+
+.chat-box {
+
+  height: 300px;
+  border: 1px solid gray;
+  margin-bottom: 10px;
+  padding: 10px;
+  overflow-y: scroll;
+
+}
+
+.post {
+
+  border: 1px solid gray;
+  margin: 10px;
+  padding: 10px;
+
+}
